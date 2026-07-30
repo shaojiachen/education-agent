@@ -1,0 +1,23 @@
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Chroma向量数据库（不要上传！体积很大）
+chroma_db/
+
+# 虚拟环境
+venv/
+env/
+
+# 密钥环境文件（防止API密钥泄露）
+.env
+*.env
+
+# 日志
+*.log
+
+# Windows系统垃圾文件
+Thumbs.db
+.DS_Store
